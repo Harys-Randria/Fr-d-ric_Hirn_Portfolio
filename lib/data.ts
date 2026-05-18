@@ -11,7 +11,7 @@ export const portfolioData = {
   },
   about: {
     title: "À propos",
-    description: "Développeur fullstack freelance avec 9 ans d'expérience en conception et livraison de solutions web et logicielles robustes et scalables : API, SaaS, applications métiers. Expert C# .NET Core et Java J2EE avec maîtrise complète du cycle de développement fullstack (Angular, TypeScript, SQL Server). Spécialisé en développement clé en main avec code propre, maintenable et performant, livré dans le respect des délais et du budget. Partenaire long terme pour maintenance, évolutions et support continu. Partenaire technique de confiance pour PME, Startups, Éditeurs de logiciel et DSI cherchant un renfort spécialisé C# .NET Fullstack et Java Fullstack.",
+    description: "Développeur fullstack freelance avec +10 ans d'expérience en conception et livraison de solutions web et logicielles robustes et scalables : API, SaaS, applications métiers. Expert C# .NET Core et Java J2EE avec maîtrise complète du cycle de développement fullstack (Angular, TypeScript, SQL Server). Spécialisé en développement clé en main avec code propre, maintenable et performant, livré dans le respect des délais et du budget. Partenaire long terme pour maintenance, évolutions et support continu. Partenaire technique de confiance pour PME, Startups, Éditeurs de logiciel et DSI cherchant un renfort spécialisé C# .NET Fullstack et Java Fullstack.",
     clients: [
       "KUHN Group",
       "Crédit Mutuel",

@@ -259,7 +259,7 @@ const Hero = () => (
           }}
         >
           <span className="text-3xl font-bold leading-none" style={{ color: colors.accent2 }}>
-            9
+            +10
           </span>
           <span className="block text-xs mt-0.5" style={{ color: colors.textSecondary }}>
             ans d'expertise

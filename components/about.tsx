@@ -25,12 +25,10 @@ const item: Variants = {
   },
 }
 
-/* ─── Années d'XP ─── */
-const yearsExp = experience.length
 
 /* ─── Stats clés ─── */
 const stats = [
-  { value: `+${yearsExp}`, label: "années d'expertise" },
+  { value: `+10`, label: "années d'expertise" },
   { value: `${about.clients.length}+`, label: 'clients majeurs' },
   { value: `${experience.length}+`, label: 'missions livrées' },
   { value: '100%', label: 'code propre & scalable' },

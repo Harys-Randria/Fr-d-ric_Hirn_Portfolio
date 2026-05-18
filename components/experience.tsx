@@ -98,7 +98,7 @@ const Experience = () => (
                 backgroundClip: 'text',
               }}
             >
-              {experience.length} ans
+              +10 ans
             </span>
             <br />
             à livrer des applications fiables et scalables
